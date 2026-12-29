@@ -1,0 +1,21 @@
+# Raw public Olist CSVs (~64 MB) and local SQLite database
+data/raw/
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter / Excel temp files
+.ipynb_checkpoints/
+~$*.xlsx
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
